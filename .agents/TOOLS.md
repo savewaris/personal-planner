@@ -51,4 +51,4 @@ No configuration, tokens or URLs are recorded here; set those up from each tool'
 - pstack (from pstack-claude)
 
 ## MCP servers
-- (none)
+- lazyweb
