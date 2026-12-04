@@ -8,14 +8,12 @@ should treat the copied files as plain instructions. Plugin skills are listed, n
 |---|---|---|---|
 | grill-me | core | copied: .agents/skills/grill-me/SKILL.md | never in this repo |
 | superpowers:brainstorming | core | listed only (install from its plugin) | never in this repo |
-| superpowers:writing-plans | core | listed only (install from its plugin) | 2026-10-16 |
+| superpowers:writing-plans | core | listed only (install from its plugin) | never in this repo |
 | superpowers:verification-before-completion | core | listed only (install from its plugin) | never in this repo |
-| superpowers:subagent-driven-development | used here | listed only (install from its plugin) | 2026-10-16 |
-| superpowers:systematic-debugging | used here | listed only (install from its plugin) | 2026-10-26 |
 
 ## Agents
 | Agent | Where | Last used here |
 |---|---|---|
-| general-purpose | built-in / plugin | 2026-10-17 |
+| (none recorded in this repo) | | |
 
 See `.agents/TOOLS.md` for plugins and MCP servers.
